@@ -231,8 +231,7 @@ function replayTraditionalPhases(cfg,samples)
                 stem = sprintf('%s_%s_site%02d',s.name,fitType,k);
                 save(fullfile(cfg.outputDir,[stem '.mat']),'result','phase','phaseCfg', ...
                     't','y','p','z','left','right','dataPath');
-                fprintf('%s: %.6f ms, delta from saved fit = %+.6g ms
-',stem,T,savedDelta);
+                fprintf('%s: %.6f ms, delta from saved fit = %+.6g ms\n',stem,T,savedDelta);
                 if ~matchesPaper || abs(savedDelta)>0.05
                     warning('%s: fixed-phase re-fit differs from the recorded reference. See traditional_replay_summary.csv.',stem);
                 end
@@ -244,8 +243,7 @@ function replayTraditionalPhases(cfg,samples)
             writetable(summary,fullfile(cfg.outputDir,'traditional_replay_summary.csv'));
         end
     end
-    fprintf('Traditional replay outputs: %s
-',cfg.outputDir);
+    fprintf('Traditional replay outputs: %s\n',cfg.outputDir);
 end
 
 %% 批量扫描函数
