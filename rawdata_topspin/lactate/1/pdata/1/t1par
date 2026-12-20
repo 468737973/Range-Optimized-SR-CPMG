@@ -1,0 +1,46 @@
+##TITLE= Parameter file, TopSpin 3.5 pl 7
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 328	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= nmrlab
+$$ 2026-10-09 11:33:45.880 +0800  nmrlab@AV600-01
+$$ D:/Data/Chaoyang Liu/Liu Xinjie/sh-261009-601-mrf-13C-satura/2/pdata/1/t1par
+$$ process C:\Bruker\TopSpin3.5pl7\prog\mod\dataserver.exe
+##$BIGDEL= 100
+##$CALCDN= yes
+##$COMPNO= 1
+##$CONV= 1e-005
+##$CURSOR= 1
+##$DRIFT= 5
+##$EDGUESS= 0
+##$EDPARM= 0
+##$FCTTYPE= 0
+##$FIDNUMB= 1
+##$FITT1T2= 0
+##$FITTYPE= 1
+##$GAMM= 10000
+##$GRADIEN= 1
+##$GUESSES= (0..23)
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+##$INC= 1
+##$INTRNG= 1
+##$LISTINC= 0.001
+##$LISTTYP= <vdlist>
+##$LITDEL= 10
+##$MAXPNTS= 13
+##$NUMPNTS= 13
+##$NUMTERM= 3
+##$PARM= (0..11)
+0.974594984972978 -1.39020493710217 1.26722671443492 0 0 0 0 0 0 0 0 0
+##$PDTYP= <pd>
+##$REGIONS= 1
+##$SHOWINT= yes
+##$SHOWPP= yes
+##$SHOWTXT= 1
+##$START= 1
+##$X_END= 90
+##$X_START= 0.01
+##$Y_END= 9.166773e+009
+##$Y_START= -3.696461e+009
+##END=

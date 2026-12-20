@@ -1,0 +1,73 @@
+##TITLE= Audit trail, TopSpin 3.5 pl 7
+##JCAMPDX= 5.01
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= nmrlab
+$$ D:/Data/Chaoyang Liu/Liu Xinjie/sh-261009-601-mrf-13C-satura/2/pdata/1/auditp.txt
+##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+(   1,<2026-10-09 10:22:20.830 +0800>,<nmrlab>,<AV600-01>,<go4>,<TopSpin 3.5.7>,
+      <created by zg
+	started at 2026-10-09 09:29:29.480 +0800,
+	POWCHK enabled, PULCHK disabled,
+       configuration hash MD5:
+       8E 95 6B DE FF B3 EE 09 F4 82 D9 96 9D 8C 72 7D
+       data hash MD5: 100000 * 13
+       CD E0 AD B6 DE 92 AB 51 F1 05 92 B3 BE 61 81 2A>)
+(   2,<2026-10-09 10:22:25.047 +0800>,<nmrlab>,<AV600-01>,<proc2d>,<TopSpin 3.5.7>,
+      <Start of raw data processing
+       xf2 F2: SI = 128K WDW = 1 LB = 1 FT_mod = 6 PKNL = 1 F1: SI = 16 MC2 = 0
+       data hash MD5: 128K * 16
+       4A B1 9E C3 1F 62 0B AB 29 9E B6 C1 1C 1A 27 BF>)
+(   3,<2026-10-09 10:22:48.117 +0800>,<nmrlab>,<AV600-01>,<proc2d>,<TopSpin 3.5.7>,
+      <pk2 fgphup F2: PHC0 = 130.5438 PHC1 = -439.4
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(   4,<2026-10-09 11:32:27.638 +0800>,<nmrlab>,<AV600-01>,<proc2d>,<TopSpin 3.5.7>,
+      <pk2 fgphup F2: PHC0 = 0 PHC1 = 0
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(   5,<2026-10-09 11:32:57.125 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88sTITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(   6,<2026-10-09 11:32:57.438 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88sTITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(   7,<2026-10-09 11:33:31.521 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88s,2.38TITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(   8,<2026-10-09 11:33:31.771 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88s,2.38TITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(   9,<2026-10-09 11:33:58.454 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88s,2.38s,1.267sTITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(  10,<2026-10-09 11:33:58.626 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88s,2.38s,1.267sTITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+(  11,<2026-10-09 11:33:59.735 +0800>,<nmrlab>,<AV600-01>,<audit>,<TopSpin 3.5.7>,
+      <user comment:
+       TITLE=IR,52min49s,13point , d1 = 100s, ,NS=2.
+       12.88s,2.38s,1.267sTITLE_END
+       data hash MD5: 128K * 16
+       5B 28 23 52 BD 7F 79 28 FA 60 52 83 94 2E 39 2A>)
+##END=
+
+$$ hash MD5
+$$ F4 7C 21 5A 26 E2 B1 E1 5E CE BB 04 1A 58 41 6F

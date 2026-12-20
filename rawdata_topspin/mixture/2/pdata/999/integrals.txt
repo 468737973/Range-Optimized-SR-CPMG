@@ -1,0 +1,7 @@
+   Current data set:
+   NAME =	sh-261012-601-mrf-13C-satura	EXPNO =	13	PROCNO = 999
+   DU   =	D:/matlab_develop/data
+
+   Number   Integrated Region     Integral
+     1    183.588    183.409         1.00000
+     2     69.348     69.105         0.69512

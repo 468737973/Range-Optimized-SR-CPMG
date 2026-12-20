@@ -1,0 +1,18 @@
+##TITLE= Audit trail, TopSpin 3.5 pl 7
+##JCAMPDX= 5.01
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= nmrlab
+$$ D:/Data/Chaoyang Liu/Liu Xinjie/sh-261020-601-mrf-13C-satura/24/audita.txt
+##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+(   1,<2026-10-20 19:36:25.474 +0800>,<nmrlab>,<AV600-01>,<go4>,<TopSpin 3.5.7>,
+      <created by zg
+	started at 2026-10-20 19:34:22.430 +0800,
+	POWCHK enabled, PULCHK disabled,
+       configuration hash MD5:
+       8E 95 6B DE FF B3 EE 09 F4 82 D9 96 9D 8C 72 7D
+       data hash MD5: 100000 * 10
+       09 53 98 1F E6 6A 70 3F 98 92 C7 7B A3 56 DC 9C>)
+##END=
+
+$$ hash MD5
+$$ 1C 67 90 A5 F1 BA 01 3A 95 40 AD 85 69 4B 79 E2

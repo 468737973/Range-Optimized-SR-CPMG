@@ -1,0 +1,40 @@
+##TITLE= List of Points
+##JCAMPDX= 5.0
+##DATA TYPE= LINK
+##BLOCKS= 1	$$ is the number of fits or point lists
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= nmrlab
+$$ 2026-10-22 21:08:22.274 +0800  nmrlab@AV600-01
+$$ D:/Data/Chaoyang Liu/Liu Xinjie/sh-261022-601-mrf-13C-satura/24/pdata/1/t1t2.dx
+##XUNITS= sec
+##YUNITS= a.u.
+##MINX=  1.000000e-002
+##MAXX=  3.000000e+001
+##MINY= -5.268424e-001
+##MAXY=  1.000000e+000
+##TITLE= Peak No. 1 at 265.659 ppm, t1/t2, I[0] = 1.001e+000, P = -1.534e+000, T =    4.191s
+##JCAMP-DX= 5.0
+##DATA TYPE= Relaxation Data
+$$
+##$FITFKT= t1/t2( 1.000577e+000, -1.534471e+000,  4.191009e+000)
+$$
+##NPOINTS= 16
+##XYPOINTS= (XY..XY)
+1.000e-002,-5.268423e-001
+2.000e-001,-4.639918e-001
+4.000e-001,-3.971194e-001
+6.000e-001,-3.353937e-001
+8.000e-001,-2.637994e-001
+1.300e+000,-1.188805e-001
+2.000e+000, 4.657892e-002
+3.000e+000, 2.542359e-001
+4.000e+000, 4.062398e-001
+6.000e+000, 6.326287e-001
+1.000e+001, 8.592499e-001
+1.400e+001, 9.476289e-001
+1.800e+001, 9.822280e-001
+2.200e+001, 9.914885e-001
+2.600e+001, 9.951352e-001
+3.000e+001, 1.000000e+000
+##END= $$ End of List for Peak No. 1
+##END= $$ End of List of Points

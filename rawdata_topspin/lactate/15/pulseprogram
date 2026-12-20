@@ -1,0 +1,144 @@
+# 1 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+;cpmg_new.t1.be
+;avance-version (20/01/13)
+;T2 measurement using Carr-Purcell-Meiboom-Gill sequence
+;
+;$CLASS=HighRes
+;$DIM=2D
+;$TYPE=
+;$SUBTYPE=
+;$COMMENT=
+
+
+# 1 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/Avance.incl" 1
+;Avance3.incl
+;   for AV III
+;
+;avance-version (13/06/17)
+;
+;$CLASS=HighRes Incl
+;$COMMENT=
+# 169 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/Avance.incl"
+;$Id: Avance3.incl,v 1.10.2.2 2013/08/30 09:43:33 ber Exp $
+# 12 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10" 2
+
+# 1 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/De.incl" 1
+;De2.incl
+;   for AVi
+;
+;avance-version (08/02/15)
+;
+;$CLASS=HighRes Incl
+;$COMMENT=
+
+# 10 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/De.incl"
+define delay rde1
+
+
+"rde1=de-de1"
+# 24 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/De.incl"
+;for multi receive
+
+
+# 33 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/De.incl"
+;$Id: De2.incl,v 1.8 2012/01/31 17:49:21 ber Exp $
+# 13 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10" 2
+
+# 1 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/Grad.incl" 1
+;Grad2.incl  -  include file for Gradient Spectroscopy
+;   for TCU3
+;
+;avance-version (07/01/17)
+;
+;$CLASS=HighRes Incl
+;$COMMENT=
+
+# 27 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/Grad.incl"
+define list<gradient> EA=<EA>
+
+
+# 31 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/Grad.incl"
+;$Id: Grad2.incl,v 1.14 2012/01/31 17:49:21 ber Exp $
+# 14 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10" 2
+
+
+define list<loopcounter> cpmglist=<$VCLIST>
+;define list<pulse> p1list = <$VPLIST>; every RF duration
+;define list<delay> vd_list=<$VDLIST> ;every TR
+define loopcounter myCounter
+"p2=p1*2"
+"d11=30m"
+# 23 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+"myCounter=cnst1"
+# 1 "mc_line 24 file C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10 dc-measurement inserted automatically"
+
+    dccorr
+# 24 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+1 ze
+
+  d1 st0
+2 50u setnmr3|0 setnmr0|34|32|33 ctrlgrad 0
+  p10:gp1;gradient
+  p1 ph10;pulse 1
+	p10:gp2;gradient 
+  p1 ph11;pulse 2
+	p10:gp3;gradient 
+  p1 ph12;pulse 3
+	p10:gp4;gradient)
+  p1 ph13;pulse 4
+
+	p10:gp5;gradient
+  p1 ph10;pulse 5
+	p10:gp6;gradien
+  p1 ph11;pulse 6
+	p10:gp7;gradienm)
+  p1 ph12;pulse 7
+	p10:gp8;gradien
+  p1 ph13;pulse 8
+# 46 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+	p10:gp9;gradient
+  p1 ph10;pulse 9
+	p10:gp10;gradien)
+  p1 ph11;pulse 10
+	p10:gp11;gradien)
+  p1 ph12;pulse 11
+	p10:gp12;gradient
+  p1 ph13;pulse 12
+
+	p10:gp13;gradientm)
+
+	20u setnmr3^0 setnmr0^34^32^33 ctrlgrad 7
+  vd ivd
+# 60 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+  p1:f1 ph2;set and inc phase
+  if "cpmglist < 1"goto 4
+3 d20
+  p2:f1 ph3;180
+  d20
+  lo to 3 times cpmglist
+  
+4 (rde1 sync de1 adc ph0 syrec) (1u 1u ph30:r):f1 (de)
+  aq cpdngs17:f1
+  rcyc=2
+
+
+	vd cpmglist.inc ivd st;inc pulse  and TE  ;inc dela
+# 74 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+  lo to 2 times myCounter
+
+  d11 wr #0 if #0
+
+exit
+# 82 "C:/Bruker/TopSpin3.5pl7/exp/stan/nmr/lists/pp/user/saturation_MRF_10"
+ph0=0
+ph1=0;180
+ph2=0;90
+ph3=1;cpmg
+ph4=0 1 2 3
+
+ph10=0
+ph11=1
+ph12=2
+ph13=3
+ph30=0
+

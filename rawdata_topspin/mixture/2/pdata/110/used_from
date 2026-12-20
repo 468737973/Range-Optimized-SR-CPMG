@@ -1,0 +1,16 @@
+##TITLE= Parameter file, TopSpin 3.8.0
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 1	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= AAA
+$$ 2026-10-18 17:13:52.936 +0800  AAA@DESKTOP-4RVJAKL
+$$ D:/matlab_develop/data/sh-261012-601-mrf-13C-satura/13/pdata/110/used_from
+$$ process E:\Bruker\TopSpin3.8.0\prog\mod\proc1d.exe
+##$CUREXP= <ser>
+##$DATPATH= <D:/matlab_develop/data>
+##$EXPNO= 13
+##$NAME= <sh-261012-601-mrf-13C-satura>
+##$PROCNO= 1
+##$PROCNO2= 10
+##END=

@@ -1,0 +1,404 @@
+#*******************************************************************
+#
+# $Source: /sc/CvsTree/sc/gen/src/form/ased_acqu.form,v $
+#
+# Copyright (c) 1995 - 2008
+# BRUKER BioSpin GmbH
+# D-76287 Rheinstetten, Germany
+#
+# All Rights Reserved
+#
+#
+# $Id: ased_acqu.form,v 1.27.2.3 2014/05/05 13:10:49 nipo Exp $
+#*******************************************************************
+EDIT_PAR COMMAND FILE
+
+DI_MODE         LONG
+ED_ENTRY        ACQU
+ORDER           FILE
+
+
+HEADER		"====== General ======"
+NAME		PULPROG
+END
+NAME		TD
+END
+NAME		SW
+END
+T_NAME		SWH
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"SWH=SW*SFO1"
+		INV_REL "SW=SWH/SFO1"
+		UNIT	"Hz"
+		FORMAT	"%14.2f Hz"
+		TEXT	"sweep width"
+END
+T_NAME          AQ
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"AQ=aqcalc(SW,SFO1,TD,DIGTYP)"
+		INV_REL	"TD=tdcalc(SW,SFO1,1.0e6*AQ,DIGTYP)"
+		UNIT	"sec"
+		FORMAT	"%14.7f sec"
+                TEXT	"acquisition time"
+END
+NAME		RG
+END
+T_NAME          DW
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"DW=1/(2*SW*SFO1)"
+		INV_REL	"SW=1000000/(2*(0.005+DW)*SFO1)"
+		UNIT	"usec"
+		FORMAT	"%14.3f usec"
+		TEXT	"dwell time "
+END
+NAME		DE
+		FORMAT	"%14.2f usec"
+END
+T_NAME		CNST1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"CNST1=CNST[1]"
+		INV_REL	"CNST[1]=CNST1"
+		FORMAT	"%14.7f"
+		TEXT	" "
+END
+T_NAME		D1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"D1=D[1]"
+		INV_REL	"D[1]=D1"
+		UNIT	"sec"
+		FORMAT	"%14.9f sec"
+		TEXT	"delay 1"
+END
+T_NAME		d11
+		TYPE	R32
+		SUBRANGE 0.0 1e8
+		CLASS	ACQU
+		REL	"d11=30m"
+		INV_REL	"D[0]=d11"
+		UNIT	"sec"
+		TEXT	"d11=30m"
+		FORMAT	"%14.8f sec"
+		NONEDIT
+END
+T_NAME		D20
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"D20=D[20]"
+		INV_REL	"D[20]=D20"
+		UNIT	"sec"
+		FORMAT	"%14.9f sec"
+		TEXT	"delay 20"
+END
+NAME		DS
+		TEXT	"number of dummy scans"
+END
+NAME		NBL
+END
+NAME		NS
+		TEXT	"scans to execute"
+END
+NAME		VCLIST
+		TEXT	"variable counter list"
+END
+NAME		VDLIST
+		TEXT	"variable delay list"
+END
+T_NAME		cpmglist
+		TYPE	I32
+		SUBRANGE 0 2147483647
+		CLASS	ACQU
+		REL	"cpmglist=            50"
+		INV_REL	"D[0]=cpmglist"
+		UNIT	"no"
+		TEXT	"cpmglist[10]={             50              50 ... }"
+		FORMAT	"%14d"
+		NONEDIT
+END
+T_NAME		myCounter
+		TYPE	I32
+		SUBRANGE 0 2147483647
+		CLASS	ACQU
+		REL	"myCounter=cnst1"
+		INV_REL	"D[0]=myCounter"
+		UNIT	"no"
+		TEXT	"myCounter=cnst1"
+		FORMAT	"%14d"
+		NONEDIT
+END
+T_NAME		rde1
+		TYPE	R32
+		SUBRANGE 0.0 1e8
+		CLASS	ACQU
+		REL	"rde1=de-de1"
+		INV_REL	"D[0]=rde1"
+		UNIT	"sec"
+		TEXT	"rde1=de-de1"
+		FORMAT	"%14.8f sec"
+		NONEDIT
+END
+T_NAME		vd
+		TYPE	R32
+		SUBRANGE 0 1e8
+		CLASS	ACQU
+		REL	"vd=    0.10000000 sec"
+		INV_REL	"D[0]=vd"
+		UNIT	"sec"
+		TEXT	"vd[20]={ 0.100000 sec 0.001000 sec... }"
+		FORMAT	"%14.8f sec"
+		NONEDIT
+END
+HEADER		"======== CHANNEL f1 ========"
+NAME		SFO1
+		FORMAT	"%14.7f MHz"
+		TEXT	"frequency of ch. 1"
+END
+NAME		O1
+		FORMAT	"%14.2f Hz"
+		TEXT	"frequency of ch. 1"
+END
+T_NAME		O1P
+		TYPE	R64
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"O1P=O1/BF1"
+		INV_REL	"O1=O1P*BF1"
+		UNIT	"ppm"
+		FORMAT	"%14.3f ppm"
+		TEXT	"frequency of ch. 1"
+END
+NAME		NUC1
+		NONEDIT
+		TEXT	"nucleus for channel 1"
+END
+T_NAME		P1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1.0e10
+		REL	"P1=P[1]"
+		INV_REL	"P[1]=P1"
+		UNIT	"usec"
+		FORMAT	"%14.3f usec"
+		TEXT	"pulse 1"
+END
+T_NAME		p2
+		TYPE	R32
+		SUBRANGE -1e38 1e38
+		CLASS	ACQU
+		REL	"p2=p1*2"
+		INV_REL	"D[0]=p2"
+		UNIT	"usec"
+		TEXT	"p2=p1*2"
+		FORMAT	"%14.2f usec"
+		NONEDIT
+END
+T_NAME		PLW1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0 233.8
+		REL	"PLW1=PLW[1]"
+		INV_REL	"PLW[1]=PLW1"
+		UNIT	"W"
+		FORMAT	"%14.5g W"
+		TEXT	"power PLW1 "
+END
+T_NAME		PLdB1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -23.7884 1000
+		REL	"if(PLW[1]>0)PLdB1=-10*log(PLW[1])/LN10;else PLdB1=1000;"
+		INV_REL	"PLW[1]=0;if(PLdB1<1000)PLW[1]=pow(10.0,(-PLdB1)/10.0)"
+		UNIT	"dB"
+		FORMAT	"%14.2f dB"
+		TEXT	"power PL1 in dB"
+END
+HEADER		"====== GRADIENT CHANNEL ====="
+NAME		GPNAM[1]
+		TEXT	"file name for gp1 "
+END
+T_NAME		GPZ1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ1=GPZ[1]"
+		INV_REL	"GPZ[1]=GPZ1"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 1"
+END
+NAME		GPNAM[2]
+		TEXT	"file name for gp2 "
+END
+T_NAME		GPZ2
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ2=GPZ[2]"
+		INV_REL	"GPZ[2]=GPZ2"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 2"
+END
+NAME		GPNAM[3]
+		TEXT	"file name for gp3 "
+END
+T_NAME		GPZ3
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ3=GPZ[3]"
+		INV_REL	"GPZ[3]=GPZ3"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 3"
+END
+NAME		GPNAM[4]
+		TEXT	"file name for gp4 "
+END
+T_NAME		GPZ4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ4=GPZ[4]"
+		INV_REL	"GPZ[4]=GPZ4"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 4"
+END
+NAME		GPNAM[5]
+		TEXT	"file name for gp5 "
+END
+T_NAME		GPZ5
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ5=GPZ[5]"
+		INV_REL	"GPZ[5]=GPZ5"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 5"
+END
+NAME		GPNAM[6]
+		TEXT	"file name for gp6 "
+END
+T_NAME		GPZ6
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ6=GPZ[6]"
+		INV_REL	"GPZ[6]=GPZ6"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 6"
+END
+NAME		GPNAM[7]
+		TEXT	"file name for gp7 "
+END
+T_NAME		GPZ7
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ7=GPZ[7]"
+		INV_REL	"GPZ[7]=GPZ7"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 7"
+END
+NAME		GPNAM[8]
+		TEXT	"file name for gp8 "
+END
+T_NAME		GPZ8
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ8=GPZ[8]"
+		INV_REL	"GPZ[8]=GPZ8"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 8"
+END
+NAME		GPNAM[9]
+		TEXT	"file name for gp9 "
+END
+T_NAME		GPZ9
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ9=GPZ[9]"
+		INV_REL	"GPZ[9]=GPZ9"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 9"
+END
+NAME		GPNAM[10]
+		TEXT	"file name for gp10 "
+END
+T_NAME		GPZ10
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ10=GPZ[10]"
+		INV_REL	"GPZ[10]=GPZ10"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 10"
+END
+NAME		GPNAM[11]
+		TEXT	"file name for gp11 "
+END
+T_NAME		GPZ11
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ11=GPZ[11]"
+		INV_REL	"GPZ[11]=GPZ11"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 11"
+END
+NAME		GPNAM[12]
+		TEXT	"file name for gp12 "
+END
+T_NAME		GPZ12
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ12=GPZ[12]"
+		INV_REL	"GPZ[12]=GPZ12"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 12"
+END
+NAME		GPNAM[13]
+		TEXT	"file name for gp13 "
+END
+T_NAME		GPZ13
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -100.0 100.0
+		REL	"GPZ13=GPZ[13]"
+		INV_REL	"GPZ[13]=GPZ13"
+		UNIT	"%"
+		FORMAT	"%14.2f %"
+		TEXT	"z-gradient strength 13"
+END
+T_NAME		P10
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1.0e10
+		REL	"P10=P[10]"
+		INV_REL	"P[10]=P10"
+		UNIT	"usec"
+		FORMAT	"%14.3f usec"
+		TEXT	"pulse 10"
+END

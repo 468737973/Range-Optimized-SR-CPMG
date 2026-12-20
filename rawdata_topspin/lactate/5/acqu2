@@ -1,0 +1,23 @@
+##TITLE= Parameter file, TopSpin 3.5 pl 7
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 1	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= nmrlab
+$$ 2026-10-22 13:04:08.803 +0800  nmrlab@AV600-01
+$$ D:\Data\Chaoyang Liu\Liu Xinjie/sh-261022-601-mrf-13C-satura/5/acqu2
+$$ process C:\Bruker\TopSpin3.5pl7\prog\mod\edparproc.exe
+##$ACQT0= 0
+##$BF1= 600.13
+##$FnMODE= 0
+##$NUC1= <1H>
+##$NusJSP= 0
+##$NusT2= 1
+##$NusTD= 0
+##$O1= 2820.611
+##$ProjAngle= 0
+##$SFO1= 600.132820611
+##$SW= 10.0138089073298
+##$SW_h= 6009.61538461538
+##$TD= 10
+##END=

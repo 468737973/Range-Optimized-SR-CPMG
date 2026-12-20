@@ -1,0 +1,27 @@
+##TITLE= Audit trail, TopSpin 3.8.0
+##JCAMPDX= 5.01
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= AAA
+$$ D:/matlab_develop/data/sh-261012-601-mrf-13C-satura/13/pdata/104/auditp.txt
+##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+(   1,<2026-10-18 17:14:19.959 +0800>,<AAA>,<DESKTOP-4RVJAKL>,<proc1d>,<TopSpin 3.8.0>,
+      <Start of raw data processing
+       fp 4 FT_mod = 6 PKNL = 1 PHC0 = 89.97604 PHC1 = -358.7 SI = 128K 
+       data hash MD5: 128K
+       26 4E 10 E9 9F 41 23 5C D4 CB 57 B9 09 DC 13 54>)
+(   2,<2026-10-18 17:16:18.514 +0800>,<AAA>,<DESKTOP-4RVJAKL>,<proc1d>,<TopSpin 3.8.0>,
+      <apk 
+       data hash MD5: 128K
+       AF 1B B5 13 35 AE 6D 3B F6 32 08 75 0D 07 ED 00>)
+(   3,<2026-10-18 17:16:19.871 +0800>,<AAA>,<DESKTOP-4RVJAKL>,<proc1d>,<TopSpin 3.8.0>,
+      <abs n ABSG = 5 
+       data hash MD5: 128K
+       46 68 1A DC E0 3F 2A 53 05 BD 90 A1 72 71 46 6B>)
+(   4,<2026-10-18 17:16:21.354 +0800>,<AAA>,<DESKTOP-4RVJAKL>,<proc1d>,<TopSpin 3.8.0>,
+      <apk 
+       data hash MD5: 128K
+       17 5D DD 87 69 F7 88 0D E4 4D 23 B1 0A 3C 69 7F>)
+##END=
+
+$$ hash MD5
+$$ 79 6E C9 FE DA 6E 41 85 55 22 42 EC A7 23 AE 87

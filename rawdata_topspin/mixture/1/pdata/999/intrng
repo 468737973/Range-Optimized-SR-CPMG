@@ -1,0 +1,4 @@
+A 1.0 #regions in PPM
+# low field   high field  bias        slope
+  183.60457424932125  183.40367911158333  -0.0  -0.0  # for region 1
+  69.338640112991  69.11803827740043  -0.0  -0.0  # for region 2

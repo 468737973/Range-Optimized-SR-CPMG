@@ -1,0 +1,2 @@
+Region 1 from 21.650 to 18.854 ppm
+T1    =       1.267s
